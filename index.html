@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INTI PARICHAYAM | 100% Homemade Cookies & Handcrafted Chocolates Hyderabad</title>
+  <meta name="description" content="Melt-in-your-mouth pure homemade butter cookies and handcrafted chocolates in Hyderabad. Baked with Love • Made from Pure Ingredients. 100% Eggless." />
+
+  <!-- Fonts & Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/images/inti_logo.jpg" type="image/jpeg" />
+</head>
+<body>
+
+  <!-- 1. Top Notice Announcement Bar -->
+  <div class="top-notice-bar">
+    🚚 Free Delivery Across Hyderabad on Orders Above ₹499! | 100% Homemade & Pure Butter
+  </div>
+
+  <!-- 2. Main App Header -->
+  <header class="app-header">
+    <div class="header-main-row container">
+      <div class="header-logo-ctn">
+        <a href="#" style="display:flex; align-items:center; gap:0.85rem;">
+          <img src="assets/images/inti_logo.jpg" alt="INTI PARICHAYAM Official Logo" class="brand-logo-img" />
+          <div class="header-logo-text">
+            INTI PARICHAYAM
+            <span class="sub">Homemade Cookies & Chocolates</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="header-actions">
+        <!-- Search Icon -->
+        <button class="header-icon-btn" id="searchIconBtn" aria-label="Search Products">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+
+        <!-- Wishlist Icon -->
+        <button class="header-icon-btn" id="wishlistIconBtn" aria-label="View Wishlist">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="header-badge" id="wishlistCountBadge">0</span>
+        </button>
+
+        <!-- Cart Icon -->
+        <button class="header-icon-btn" id="cartIconBtn" aria-label="View Shopping Cart">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="header-badge cart-count-badge">0</span>
+        </button>
+
+        <!-- Direct WhatsApp Button -->
+        <a href="https://wa.me/918498984818?text=Hi%20Inti%20Parichayam!%20I%20want%20to%20order%20fresh%20cookies%20and%20chocolates." target="_blank" class="btn-whatsapp-header">
+          <span>💬</span> WhatsApp
+        </a>
+      </div>
+    </div>
+
+    <!-- Menu Sub-bar -->
+    <nav class="menu-bar-sub">
+      <ul class="menu-links-list">
+        <li><a href="#bestsellers" class="menu-link-item">Homemade Cookies</a></li>
+        <li><a href="#bestsellers" class="menu-link-item">Handcrafted Chocolates</a></li>
+        <li><a href="#bestsellers" class="menu-link-item">Gift Combos</a></li>
+        <li><a href="#reviews" class="menu-link-item">Reviews</a></li>
+        <li><a href="#faqs" class="menu-link-item">FAQs</a></li>
+        <li><a href="#about" class="menu-link-item">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 3. Hero Carousel Banner Slider -->
+  <section class="hero-slider-section">
+    <div class="banner-wrapper" id="bannerSliderContainer">
+      <!-- Slider Content Rendered Dynamically via js/app.js -->
+    </div>
+    <button class="slider-btn prev" id="sliderPrevBtn" aria-label="Previous Slide">❮</button>
+    <button class="slider-btn next" id="sliderNextBtn" aria-label="Next Slide">❯</button>
+  </section>
+
+  <!-- 4. Browse Categories -->
+  <section class="categories-section">
+    <div class="container">
+      <h2 class="section-heading-title">Noru Urupinche Categories</h2>
+      <div class="category-circles-grid" id="categoryCirclesGrid">
+        <!-- Rendered dynamically via js/app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Product Bestsellers Grid -->
+  <section class="bestsellers-section" id="bestsellers">
+    <div class="container">
+      <div class="bestsellers-header-row">
+        <h2 class="section-heading-title" style="margin-bottom:0;">Bestseller Cookies & Chocolates</h2>
+        <a href="#bestsellers" class="view-all-link">View All Range</a>
+      </div>
+
+      <div class="products-grid-crusant" id="productsGrid">
+        <!-- Rendered dynamically via js/app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Brand Story & Hygiene Spotlight Section -->
+  <section class="story-video-section" id="about">
+    <div class="container story-grid">
+      <div class="story-content">
+        <h2>Na Intiki Chesinantha Hygiene Ga! 🏡</h2>
+        <p>
+          At <strong>INTI PARICHAYAM</strong>, every cookie jar and chocolate truffle box is handcrafted in small home batches under strict sanitized standards. 
+          <em>Baked with Love • Made from Pure Ingredients</em>.
+        </p>
+        <ul class="story-features-list">
+          <li><span>✨</span> 100% Pure Amul Butter - Zero Margarine or Palm Oil</li>
+          <li><span>🍫</span> Handcrafted Belgian Chocolates & Zero Artificial Preservatives</li>
+          <li><span>📦</span> Airtight Sealed Jars & Gift Boxes - Delivered Fresh Across Hyderabad</li>
+        </ul>
+      </div>
+
+      <div class="story-media-box">
+        <img src="assets/images/inti_banner_1.jpg" alt="INTI PARICHAYAM Artisanal Baking & Chocolates" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Customer Reviews Spotlight Section -->
+  <section class="reviews-section-enhanced" id="reviews">
+    <div class="container">
+      <div class="section-heading-title" style="display:block; text-align:center; margin-bottom:2rem;">Customer Reviews & Ratings</div>
+
+      <div class="reviews-summary-bar">
+        <div class="rating-score-box">
+          <span class="score-num">4.9</span>
+          <div>
+            <div style="color:#F59E0B; font-size:1.25rem;">⭐⭐⭐⭐⭐</div>
+            <div style="font-size:0.85rem; color:#666;">Based on 450+ Verified Hyderabad Orders</div>
+          </div>
+        </div>
+
+        <div>
+          <button class="btn-write-review" id="writeReviewBtn">✍️ Write a Review</button>
+        </div>
+      </div>
+
+      <div class="reviews-grid-crusant" id="reviewsGrid">
+        <!-- Rendered dynamically via js/app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Interactive FAQ Accordion Section -->
+  <section class="faq-section" id="faqs">
+    <div class="container">
+      <h2 class="section-heading-title" style="display:block; text-align:center; margin-bottom:2.5rem;">Frequently Asked Questions</h2>
+      
+      <div class="faq-accordion-list" id="faqAccordionList">
+        <!-- Rendered dynamically via js/app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-logo-box">
+            <img src="assets/images/inti_logo.jpg" alt="INTI PARICHAYAM Official Logo" style="width:54px; height:54px; border-radius:50%; border:2px solid var(--button-accent);" />
+            <div>
+              <h3 style="color:#FFFFFF; font-size:1.4rem; margin-bottom:0;">INTI PARICHAYAM</h3>
+              <span style="font-size:0.75rem; color:var(--menu-bar-bg);">Baked with Love • Made from Pure Ingredients</span>
+            </div>
+          </div>
+          <p>
+            Bringing love, purity, and authentic homemade taste straight from our kitchen to your doorstep in Hyderabad. Handcrafted cookies and chocolates.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#bestsellers">Homemade Cookies</a></li>
+            <li><a href="#bestsellers">Handcrafted Chocolates</a></li>
+            <li><a href="#reviews">Customer Reviews</a></li>
+            <li><a href="#faqs">FAQs</a></li>
+            <li><a href="#about">Hygiene Promise</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-title">Quick Contact</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/918498984818" target="_blank">💬 WhatsApp: +91 8498984818</a></li>
+            <li><a href="https://instagram.com/IntiParichayam" target="_blank">📸 Instagram: @IntiParichayam</a></li>
+            <li><a href="https://wa.me/918498984818" target="_blank">📍 Hyderabad, Telangana</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 INTI PARICHAYAM Homemade Cookies & Chocolates. All rights reserved. Made with ❤️ in Hyderabad.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 10. Floating WhatsApp FAB -->
+  <a href="https://wa.me/918498984818?text=Hi%20Inti%20Parichayam!%20I%20am%20browsing%20your%20website%20and%20want%20to%20order%20cookies%20and%20chocolates!" target="_blank" class="whatsapp-fab" aria-label="Direct WhatsApp Contact">
+    💬
+  </a>
+
+  <!-- 11. Slide-Out Shopping Bag Drawer -->
+  <div class="cart-drawer-backdrop" id="cartDrawerBackdrop">
+    <div class="cart-drawer">
+      <div class="cart-header">
+        <h3><span>🍪</span> My INTI PARICHAYAM Box</h3>
+        <button class="close-cart-btn" id="closeCartBtn" aria-label="Close Cart">&times;</button>
+      </div>
+
+      <div class="cart-body" id="cartItemsContainer">
+        <!-- Rendered dynamically via js/app.js -->
+      </div>
+
+      <div class="cart-footer">
+        <label style="font-size:0.8rem; font-weight:700; color:var(--text-muted); margin-bottom:0.25rem; display:block;">Select Delivery Locality in Hyderabad:</label>
+        <select id="localitySelect" style="width:100%; padding:0.6rem; border-radius:6px; border:1px solid #DDD; margin-bottom:1rem;">
+          <!-- Populated via js/app.js -->
+        </select>
+
+        <div style="display:flex; justify-content:space-between; font-size:0.9rem; color:#666; margin-bottom:0.35rem;">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">₹0</span>
+        </div>
+        <div style="display:flex; justify-content:space-between; font-size:1.15rem; font-weight:800; color:#1A1A1A; margin-top:0.5rem; padding-top:0.5rem; border-top:1px dashed #DDD;">
+          <span>Total Order Value</span>
+          <span id="cartTotal">₹0</span>
+        </div>
+
+        <button class="btn-whatsapp-checkout" id="sendWhatsAppCartBtn">
+          <span>💬</span> Send Order on WhatsApp
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- 12. Interactive Write a Review Modal -->
+  <div class="review-modal-backdrop" id="reviewModalBackdrop">
+    <div class="review-modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1.25rem;">
+        <h3 style="font-size:1.2rem; font-weight:800; color:var(--header-main);">Write a Customer Review ✍️</h3>
+        <button id="closeReviewModalBtn" style="font-size:1.5rem; color:#888;">&times;</button>
+      </div>
+
+      <form id="reviewForm" style="display:flex; flex-direction:column; gap:1rem;">
+        <div>
+          <label style="font-size:0.85rem; font-weight:700; display:block; margin-bottom:0.25rem;">Your Name *</label>
+          <input type="text" id="reviewAuthorInput" required style="width:100%; padding:0.6rem; border-radius:6px; border:1px solid #DDD;" placeholder="e.g. Sravanthi K." />
+        </div>
+
+        <div>
+          <label style="font-size:0.85rem; font-weight:700; display:block; margin-bottom:0.25rem;">Your Hyderabad Locality</label>
+          <input type="text" id="reviewLocInput" style="width:100%; padding:0.6rem; border-radius:6px; border:1px solid #DDD;" placeholder="e.g. Dilsukhnagar, LB Nagar, Madhapur" />
+        </div>
+
+        <div>
+          <label style="font-size:0.85rem; font-weight:700; display:block; margin-bottom:0.25rem;">Rating *</label>
+          <select id="reviewRatingSelect" style="width:100%; padding:0.6rem; border-radius:6px; border:1px solid #DDD;">
+            <option value="5">⭐⭐⭐⭐⭐ (5/5 Excellent Cookies & Chocolates)</option>
+            <option value="4">⭐⭐⭐⭐ (4/5 Very Good)</option>
+            <option value="3">⭐⭐⭐ (3/5 Good)</option>
+          </select>
+        </div>
+
+        <div>
+          <label style="font-size:0.85rem; font-weight:700; display:block; margin-bottom:0.25rem;">Your Review *</label>
+          <textarea id="reviewCommentInput" required rows="3" style="width:100%; padding:0.6rem; border-radius:6px; border:1px solid #DDD;" placeholder="Tell us about the cookies, chocolates, pure butter smell, or delivery..."></textarea>
+        </div>
+
+        <button type="submit" style="background:var(--header-main); color:#FFF; padding:0.85rem; border-radius:var(--radius-full); font-weight:800; font-size:0.95rem; margin-top:0.5rem;">
+          Submit Review ⭐
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- 13. Instant Search Modal -->
+  <div class="search-modal-backdrop" id="searchModalBackdrop">
+    <div class="search-modal-card">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem;">
+        <h3 style="font-size:1.1rem; font-weight:700; color:var(--header-main);">Search INTI PARICHAYAM</h3>
+        <button id="closeSearchModalBtn" style="font-size:1.5rem; color:#888;">&times;</button>
+      </div>
+      <input type="text" class="search-input" id="searchInput" placeholder="Search Choco Burst, Ragi Almond, Chocolates..." />
+      <div id="searchResultsGrid" style="margin-top:1rem; max-height:300px; overflow-y:auto;"></div>
+    </div>
+  </div>
+
+  <!-- 14. Toast Notifications -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Scripts -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
